@@ -57,6 +57,7 @@ export function WaitlistForm() {
   
   if (isSubmitted) {
     return (
+        
       <div className="text-center p-8 bg-bg-card rounded-2xl border border-primary-purple/30">
         <div className="text-6xl mb-4">🎉</div>
         <h3 className="text-2xl font-bold mb-2 text-white">You&apos;re On The List!</h3>

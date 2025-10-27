@@ -145,9 +145,11 @@ export function Tokenomics() {
           transition={{ duration: 0.6, delay: 0.6 }}
           className="text-center mt-8"
         >
-          <Button variant="secondary" size="lg">
-            View Full Tokenomics
-          </Button>
+          <a href="/tokenomics">
+            <Button variant="secondary" size="lg">
+              View Full Tokenomics
+            </Button>
+          </a>
         </motion.div>
       </div>
     </section>
